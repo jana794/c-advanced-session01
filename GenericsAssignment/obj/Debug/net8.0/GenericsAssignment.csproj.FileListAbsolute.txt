@@ -1,0 +1,16 @@
+C:\Users\LAPTOP\Downloads\GenericsAssignment\GenericsAssignment\bin\Debug\net8.0\GenericsAssignment.exe
+C:\Users\LAPTOP\Downloads\GenericsAssignment\GenericsAssignment\bin\Debug\net8.0\GenericsAssignment.deps.json
+C:\Users\LAPTOP\Downloads\GenericsAssignment\GenericsAssignment\bin\Debug\net8.0\GenericsAssignment.runtimeconfig.json
+C:\Users\LAPTOP\Downloads\GenericsAssignment\GenericsAssignment\bin\Debug\net8.0\GenericsAssignment.runtimeconfig.dev.json
+C:\Users\LAPTOP\Downloads\GenericsAssignment\GenericsAssignment\bin\Debug\net8.0\GenericsAssignment.dll
+C:\Users\LAPTOP\Downloads\GenericsAssignment\GenericsAssignment\bin\Debug\net8.0\GenericsAssignment.pdb
+C:\Users\LAPTOP\Downloads\GenericsAssignment\GenericsAssignment\obj\Debug\net8.0\GenericsAssignment.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\LAPTOP\Downloads\GenericsAssignment\GenericsAssignment\obj\Debug\net8.0\GenericsAssignment.AssemblyInfoInputs.cache
+C:\Users\LAPTOP\Downloads\GenericsAssignment\GenericsAssignment\obj\Debug\net8.0\GenericsAssignment.AssemblyInfo.cs
+C:\Users\LAPTOP\Downloads\GenericsAssignment\GenericsAssignment\obj\Debug\net8.0\GenericsAssignment.csproj.CoreCompileInputs.cache
+C:\Users\LAPTOP\Downloads\GenericsAssignment\GenericsAssignment\obj\Debug\net8.0\GenericsAssignment.dll
+C:\Users\LAPTOP\Downloads\GenericsAssignment\GenericsAssignment\obj\Debug\net8.0\refint\GenericsAssignment.dll
+C:\Users\LAPTOP\Downloads\GenericsAssignment\GenericsAssignment\obj\Debug\net8.0\GenericsAssignment.pdb
+C:\Users\LAPTOP\Downloads\GenericsAssignment\GenericsAssignment\obj\Debug\net8.0\GenericsAssignment.genruntimeconfig.cache
+C:\Users\LAPTOP\Downloads\GenericsAssignment\GenericsAssignment\obj\Debug\net8.0\ref\GenericsAssignment.dll
+C:\Users\LAPTOP\Downloads\GenericsAssignment\GenericsAssignment\obj\Debug\net8.0\Generics.9745E0AC.Up2Date
